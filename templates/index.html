@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=movie" />
+</head>
+<body>
+    <button onclick="fetch('/run/kdenlive')"><img src="{{ url_for('static', filename='img/kdenlive.png') }}" alt="Kdenlive"></button>
+    <button onclick="fetch('/run/reaper')"><img src="{{ url_for('static', filename='img/reaper.png') }}" alt="REAPER"></button>
+    <button onclick="fetch('/run/gimp')"><img src="{{ url_for('static', filename='img/gimp.webp') }}" alt="GIMP"></button>
+    <button onclick="fetch('/run/mute')"><img src="{{ url_for('static', filename='img/Mute.png') }}" alt="Mute Audio"></button>
+    <button onclick="fetch('/run/firealpaca')"><img src="{{ url_for('static', filename='img/firealpaca.png') }}" alt="firealpaca"></button>
+    <button onclick="fetch('/run/steam')"><img src="{{ url_for('static', filename='img/Steam.webp') }}" alt="Steam"></button>
+</body>
+</html>
