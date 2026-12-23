@@ -40,7 +40,7 @@ Commercial macro pads and cloud-dependent companion apps are overkill for quick 
 ### 1. Virtual Environment & Dependencies
 
 ```bash
-mkdir -p ~/android-dock && cd ~/android-dock
+mkdir -p ~/android-deck && cd ~/android-deck
 python3 -m venv .venv
 .venv/bin/pip install --upgrade pip
 .venv/bin/pip install flask
